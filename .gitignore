@@ -1,0 +1,8 @@
+node_modules/ 
+coverage/ 
+package-lock.json 
+.env 
+.env.local 
+*.log 
+.DS_Store 
+Thumbs.db 

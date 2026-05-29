@@ -1,0 +1,23 @@
+{
+  "name": "testareunitarajavascript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "type": "module",
+	"scripts": {
+		"test": "vitest",
+    "test:verbose": "vitest --reporter verbose", 
+		"test:coverage": "vitest --coverage"
+	},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.7",
+    "vitest": "^4.1.7"
+  }
+}
